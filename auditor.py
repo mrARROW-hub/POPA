@@ -39,29 +39,48 @@ def inspect_website(url):
         else:
             external_links.append(href)
     broken_links = []
-    with ThreadPoolExecutor(max_workers=10) as executor:
+    client_errors = []
+    server_errors = []
+    connection_errors = []
+    with ThreadPoolExecutor(max_workers=5) as executor:
         results = executor.map(check_link, internal_links + external_links)
         for result in tqdm(results, desc="Checking Links", total = len(internal_links + external_links), unit="link", ascii=True):
             if result is not None:
+                href, status = result
+                if status == "No Connection:/":
+                    connection_errors.append(result)
+                elif 500<= status <=599:
+                    server_errors.append(result)
+                elif 400<= status <=499:
+                    client_errors.append(result)
                 broken_links.append(result)
+                
 
-    return soup, description, h1_text, images, missing_alt, all_h1, links, internal_links, external_links, broken_links
+    return soup, description, h1_text, images, missing_alt, all_h1, links, internal_links, external_links, broken_links, client_errors, server_errors, connection_errors, status, links
 
 website = input("What's your website URL? ------>").strip()
 
-page, description, h1_text, images, missing_alt, all_h1, links, internal_links, external_links, broken_links = inspect_website(website)
+page, description, h1_text, images, missing_alt, all_h1, links, internal_links, external_links, broken_links, client_errors, server_errors, connection_errors, status, links = inspect_website(website)
 
-
-print(page.title)
-print("\nMeta Description:", description)
-print("\nH1 Heading:", h1_text)
-print("\nNumber of Images found:", len(images))
-print("\nThe Images with missing ALT:", len(missing_alt))
-print("\nNumber of H1 Headings Found:", len(all_h1))
-print("\nNumber of Links Found:", len(links))
-print("\nNumber of links that are internal:", len(internal_links))
-print("\nNumber of links that are external:", len(external_links))
-print("\nNumber of Broken Links Found:", len(broken_links))
-for link, status in broken_links:
-    print(status, "|", link)
+print("======================POPA AUDITOR======================")
+print(f"\n {page.title}   :)")
+print(f"\nMeta Description: {description}")
+print(f"\nH1 Heading: {h1_text}")
+print(f"\nNumber of Images found: {len(images)}")
+print(f"\nThe Images with missing ALT: {len(missing_alt)}")
+print(f"\nNumber of H1 Headings Found: {len(all_h1)}")
+print(f"\nNumber of Links Found: {len(links)}")
+print(f"\nNumber of links that are internal: {len(internal_links)}")
+print(f"\nNumber of links that are external: {len(external_links)}")
+print("\n ===============Audited Links==================")
+print(f"\nTotal Broken Links: {len(broken_links)}  {"¯\_(ツ)_/¯"}")
+print(f"\nNumber of Connection Errors Found: {len(connection_errors)}")
+for href, status in connection_errors:
+        print(f" {status} | {href}")
+print(f"\nNumber of Client Errors Found: {len(client_errors)}")
+for href, status in client_errors:
+        print(f" {status} | {href}")
+print(f"\nNumber of Server Errors Found: {len(server_errors)}")
+for href, status in server_errors:
+        print(f" {status} | {href}")
 input("\nPress enter to exit......");
