@@ -36,7 +36,7 @@ Installation
 
 Clone this repository:
 
-git clone [](https://github.com/mrARROW-hub/POPA)
+git clone https://github.com/mrARROW-hub/POPA
 
 Navigate into the project folder:
 
