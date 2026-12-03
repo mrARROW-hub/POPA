@@ -73,7 +73,7 @@ print(f"\nNumber of Links Found: {len(links)}")
 print(f"\nNumber of links that are internal: {len(internal_links)}")
 print(f"\nNumber of links that are external: {len(external_links)}")
 print("\n ===============Audited Links==================")
-print(f"\nTotal Broken Links: {len(broken_links)}  {"¯\_(ツ)_/¯"}")
+print(f"\nTotal Broken Links: {len(broken_links)}  {'¯\\_(ツ)_/¯'}")
 print(f"\nNumber of Connection Errors Found: {len(connection_errors)}")
 for href, status in connection_errors:
         print(f" {status} | {href}")
