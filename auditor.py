@@ -55,32 +55,51 @@ def inspect_website(url):
                     client_errors.append(result)
                 broken_links.append(result)
                 
+    return soup, description, h1_text, images, missing_alt, all_h1, links, internal_links, external_links, broken_links, client_errors, server_errors, connection_errors
 
-    return soup, description, h1_text, images, missing_alt, all_h1, links, internal_links, external_links, broken_links, client_errors, server_errors, connection_errors, status, links
+def main():
 
-website = input("What's your website URL? ------>").strip()
+ print(r"""[POPA@AUDIT-SYSTEM ~]$ initialize)
 
-page, description, h1_text, images, missing_alt, all_h1, links, internal_links, external_links, broken_links, client_errors, server_errors, connection_errors, status, links = inspect_website(website)
+██████╗  ██████╗ ██████╗  █████╗
+██╔══██╗██╔═══██╗██╔══██╗██╔══██╗
+██████╔╝██║   ██║██████╔╝███████║
+██╔═══╝ ██║   ██║██╔═══╝ ██╔══██║
+██║     ╚██████╔╝██║     ██║  ██║
+╚═╝      ╚═════╝ ╚═╝     ╚═╝  ╚═╝
 
-print("======================POPA AUDITOR======================")
-print(f"\n {page.title}   :)")
-print(f"\nMeta Description: {description}")
-print(f"\nH1 Heading: {h1_text}")
-print(f"\nNumber of Images found: {len(images)}")
-print(f"\nThe Images with missing ALT: {len(missing_alt)}")
-print(f"\nNumber of H1 Headings Found: {len(all_h1)}")
-print(f"\nNumber of Links Found: {len(links)}")
-print(f"\nNumber of links that are internal: {len(internal_links)}")
-print(f"\nNumber of links that are external: {len(external_links)}")
-print("\n ===============Audited Links==================")
-print(f"\nTotal Broken Links: {len(broken_links)}  {'¯\\_(ツ)_/¯'}")
-print(f"\nNumber of Connection Errors Found: {len(connection_errors)}")
-for href, status in connection_errors:
+[+] WEB SCANNER INITIALIZED
+[+] SEO ANALYSIS MODULE LOADED
+[+] LINK INSPECTION MODULE LOADED
+[+] AWAITING TARGET URL...""")
+
+
+ website = input("What's your website URL? ------>").strip()
+ 
+
+ page, description, h1_text, images, missing_alt, all_h1, links, internal_links, external_links, broken_links, client_errors, server_errors, connection_errors = inspect_website(website)
+ 
+
+ print(f"\n {page.title}   :) ")
+ print(f"\nMeta Description: {description}")
+ print(f"\nH1 Heading: {h1_text}")
+ print(f"\nNumber of Images found: {len(images)}")
+ print(f"\nThe Images with missing ALT: {len(missing_alt)}")
+ print(f"\nNumber of H1 Headings Found: {len(all_h1)}")
+ print(f"\nNumber of Links Found: {len(links)}")
+ print(f"\nNumber of links that are internal: {len(internal_links)}")
+ print(f"\nNumber of links that are external: {len(external_links)}")
+ print("\n ===============Audited Links==================")
+ print(f"\nTotal Broken Links: {len(broken_links)}  {'¯\\_(ツ)_/¯'}")
+ print(f"\nNumber of Connection Errors Found: {len(connection_errors)}")
+ for href, status in connection_errors:
         print(f" {status} | {href}")
-print(f"\nNumber of Client Errors Found: {len(client_errors)}")
-for href, status in client_errors:
+ print(f"\nNumber of Client Errors Found: {len(client_errors)}")
+ for href, status in client_errors:
         print(f" {status} | {href}")
-print(f"\nNumber of Server Errors Found: {len(server_errors)}")
-for href, status in server_errors:
+ print(f"\nNumber of Server Errors Found: {len(server_errors)}")
+ for href, status in server_errors:
         print(f" {status} | {href}")
-input("\nPress enter to exit......");
+ input("\nPress enter to exit......");
+ if __name__ == "__main__":
+    main()
