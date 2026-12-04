@@ -114,4 +114,5 @@ def main():
         print(f" {status} | {href}")
  input("\nPress enter to exit......");
  if __name__ == "__main__":
+    print("POPA is Booting.....")
     main()
