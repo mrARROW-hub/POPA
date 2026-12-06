@@ -1,13 +1,16 @@
-# POPA 🔍
+<img width="593" height="487" alt="Screenshot (459)" src="https://github.com/user-attachments/assets/13787fd6-e074-481c-8077-2947e13763d5" />
+
+
+# POPA
 ### Lightweight Website Auditing Tool
 
-**POPA** is a lightweight, terminal-based website auditing tool built with Python. It scans websites, inspects essential SEO elements, analyzes images, and identifies broken links — all directly from your terminal.
+**POPA** is a lightweight, terminal-based website auditing tool built with Python. It scans websites, inspects essential SEO elements, analyzes images, and identifies broken links so that you can fix them!!
 
-No complicated dashboards. No unnecessary setup. Just a simple website audit.
+POPA prefers simplicity before complexity like other auditing Websites
 
 ---
 
-## ✨ Features
+## Features
 
 POPA provides a collection of essential website inspection tools:
 
@@ -21,7 +24,7 @@ POPA provides a collection of essential website inspection tools:
 
 ---
 
-## 🚀 Installation
+## Installation ٩(ˊᗜˋ*)و
 
 ### Prerequisites
 
@@ -70,7 +73,7 @@ POPA will retrieve the website information and generate an audit report.
 
 ---
 
-## 🛠️ Built With
+## Built With
 
 POPA is built using Python and the following libraries:
 
@@ -83,7 +86,7 @@ POPA is built using Python and the following libraries:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 POPA/
@@ -97,30 +100,17 @@ POPA/
 
 ---
 
-## 🎯 Project Scope
+## Project Scope
 
-POPA is designed as a lightweight website auditing tool for basic website inspection and link analysis.
-
-It is not intended to replace comprehensive SEO platforms or enterprise-grade website auditing systems.
-
+My scope is to make a simple website auditing tool which can audit and make a report of your website in seconds without throwing complex graphs on you!! and the result came out to be POPA
 ---
+## Problems 
+(only for those who wanna know what problems i faced while working on POPA)
+There were a lot of problems that came along the way of making this project specially because i have never coded in my life out of vibe coding and for the first time i sat for hours figuring everything out and taking lectures and learning the concept from chatgpt shout out to him. The most hectic part was when i got stuck with the reviewing part. I also planned to make it a web app but it was all i can do😭. But it was a fun movement. 
 
-## 🤝 Contributing
+## License/credits (づ ᴗ _ᴗ)づ♡
 
-Contributions, suggestions, and bug reports are welcome!
-
-If you have an idea that could improve POPA:
-
-1. Fork the repository.
-2. Create a new branch.
-3. Make your changes.
-4. Submit a pull request.
-
----
-
-## 📜 License
-
-This project is open source. See the repository for licensing information.
+This project is open source. See the repository for licensing information.The ascii art in the terminal of the crocodile is from the https://www.asciiart.eu/ website 
 
 ---
 
