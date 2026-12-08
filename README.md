@@ -6,7 +6,7 @@
 
 **POPA** is a lightweight, terminal-based website auditing tool built with Python. It scans websites, inspects essential SEO elements, analyzes images, and identifies broken links so that you can fix them!!
 
-POPA prefers simplicity before complexity like other auditing Websites
+POPA prefers simplicity before complexity like other auditing Websites.I found the main issue about other auditing websites is that they in order to give the proper information by mistake makes the report a lot more confusing and complicated though its not a issue in POPA.
 
 ---
 
@@ -55,8 +55,6 @@ popa
 That's it! POPA will launch in your terminal.
 
 ---
-
-## 🖥️ Usage
 
 1. Launch POPA using the `popa` command.
 2. Enter the URL of the website you want to inspect when prompted.
