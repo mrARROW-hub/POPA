@@ -113,6 +113,8 @@ def main():
  for href, status in server_errors:
         print(f" {status} | {href}")
  input("\nPress enter to exit......");
- if __name__ == "__main__":
+ input("\nPress enter to exit......")
+
+if __name__ == "__main__":
     print("POPA is Booting.....")
     main()
