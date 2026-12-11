@@ -26,7 +26,24 @@ POPA provides a collection of essential website inspection tools:
 
 ## Installation ٩(ˊᗜˋ*)و
 
-### Prerequisites
+
+Option 1: Download the executable (Windows)
+
+You can run POPA without installing Python or Git.
+
+Visit the [POPA releases](https://github.com/mrARROW-hub/POPA/releases) page.
+
+Download the latest POPA.exe file.
+
+Open the downloaded executable.
+
+That's it! POPA will launch directly in your terminal.
+
+Note: An active internet connection is required to scan websites.
+
+### Prerequisites(for those who want to install POPA through its source code basically for the developers!!)
+
+`⎚⩊⎚´
 
 Before installing POPA, make sure you have:
 
